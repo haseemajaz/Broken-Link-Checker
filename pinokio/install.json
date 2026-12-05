@@ -1,0 +1,1 @@
+{"run":[{"method":"shell.run","params":{"message":["pip install -r requirements.txt"],"venv":"env"}},{"method":"notify","params":{"html":"Installed. Click <b>Start</b>, then type the website URL you want to check (for example <b>https://example.com</b>) and press Enter. Broken links are listed in the terminal and saved to <b>broken-links.csv</b>."}}]}
